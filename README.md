@@ -128,17 +128,17 @@ Me chamo Pedro Cintra Silveira, moro no estado do Rio de Janeiro e curso Engenha
 <p>
   <img 
     align="left" 
-    alt="GitHub Stats" 
+    alt="Estatísticas do GitHub" 
     height="200" 
     style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=PedroCintra67&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+    src="https://github-readme-stats-fast.vercel.app/api?username=PedroCintra67&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
   />
 
 <img 
       align="left" 
-      alt="GitHub Stats" 
+      alt="Linguagens mais usadas" 
       height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroCintra67&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+      src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=PedroCintra67&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
   />
 
 </p>
